@@ -48,6 +48,11 @@
 		<title2>家电家居</title2>
 	</data>
 	<data>
+		<index>001</index>
+		<url>https://show.jd.com/m/bD16yYZ9DOE4dPxB/</url>
+		<title>[京东]-天天赚钱 领(京豆)</title>
+	</data>
+	<data>
 		<index>002</index>
 		<url>https://pro.m.jd.com/mall/active/3RLqT5qKR4uVAXKxezQTYL9ArSR2/index.html</url>
 		<title>[京东]-天天低价(签到领京豆)</title>
@@ -55,21 +60,16 @@
 		<title2>看病买药</title2>
 	</data>
 	<data>
-		<index>001</index>
-		<url>https://show.jd.com/m/bD16yYZ9DOE4dPxB/</url>
-		<title>[京东]-天天赚钱 领(京豆)</title>
-	</data>
-	<data>
-		<index>001</index>
-		<url>https://pro.m.jd.com/mall/active/3xVB23LvQ7W5hEQVeMKbuu53wLn/index.html</url>
-		<title>[京东]-&lt;B&gt;猜价格赢(京豆)&lt;/B&gt;</title>
-	</data>
-	<data>
 		<index>002</index>
 		<url>https://pro.m.jd.com/mall/active/AZPuLq2CMt4zRj7cE8Uno31nvYz/index.html</url>
 		<title>[京东]-&lt;B&gt;家庭常备药 每日签到(领京豆)&lt;/B&gt;</title>
 		<url2>https://pro.m.jd.com/mall/active/sSFiqWRdzGTU9ByynawT1k5mix4/index.html</url2>
 		<title2>家庭常备药 做任务赚奖励</title2>
+	</data>
+	<data>
+		<index>001</index>
+		<url>https://pro.m.jd.com/mall/active/3xVB23LvQ7W5hEQVeMKbuu53wLn/index.html</url>
+		<title>[京东]-&lt;B&gt;猜价格赢(京豆)&lt;/B&gt;</title>
 	</data>
 	<data>
 		<index>003</index>
