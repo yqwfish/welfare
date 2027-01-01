@@ -9,11 +9,9 @@
 -->
 <DATAS>
 	<data>
-		<index>002</index>
-		<url>https://wx.10086.cn/qwhdhub/qwhdmark/1021122301</url>
-		<title>[中国移动10086]-签到有礼</title>
-		<url2>http://wx.10086.cn/website/spa/mkactivity/preferential</url2>
-		<title2>优惠集锦</title2>
+		<index>001</index>
+		<url>http://wx.10086.cn/website/spa/mkactivity/preferential</url>
+		<title>[中国移动10086]-优惠集锦</title>
 	</data>
 	<data>
 		<index>001</index>
